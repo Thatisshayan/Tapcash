@@ -33,7 +33,7 @@
     "bcrypt": "^6.0.0",
     "cron": "^4.4.0",
     "drizzle-orm": "^0.45.2",
-    "firebase": "^12.18.0",
+    "firebase": "^13.5.1",
     "firebase-admin": "^14.3.0",
     "framer-motion": "^13.1.1",
     "jose": "^6.2.10",
